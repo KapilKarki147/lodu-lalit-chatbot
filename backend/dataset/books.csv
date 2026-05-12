@@ -1,0 +1,61 @@
+id,title,author,category,keywords,availability,shelf_number
+B0001,GATE 2024,Ar. Jinisha Jain,GK,"gate 2024, gk",Yes,A-001
+B0002,NET 4.5,Kogent Learning Solutions Inc.,Dreamtech Press,"net 4.5, dreamtech press",Yes,A-002
+B0003,Machine Learning,"John Paul Mueller,Luca Massaron",Dummies,"machine learning, dummies",Yes,A-003
+B0004,Python Programming,OXFORD univercity,Reema Thareja,"python programming, reema thareja",Yes,A-004
+B0005,GATE 2025,Unknown,GK Publication,"gate 2025, gk publication",Yes,A-005
+B0006,Python Programming,Unknown,T Balaji Publication,"python programming, t balaji publication",Yes,A-006
+B0007,CAT Examinations,Unknown,General,"cat examinations, general",Yes,A-007
+B0008,Machine Learning Design Patterns,"Valliappa Lakshmanan,Sara Rabinson",SHRAFF Publishers,"machine learning design patterns, shraff publishers",Yes,A-008
+B0009,Python Programming,Unknown,General,"python programming, general",Yes,A-009
+B0010,Software Engineering,Chandramauli Seetaraman,Pearson,"software engineering, pearson",Yes,A-nan
+B0011,MAH-CET MBA,Unknown,General,"mah-cet mba, general",Yes,A-010
+B0012,CAT Examinations,Sharma,MCGrawHill,"cat examinations, mcgrawhill",Yes,A-011
+B0014,Quantitative Aptitude,Dr.R.S.Agarwal,S.Chant Publication,"quantitative aptitude, s.chant publication",Yes,A-012
+B0015,Fundamentals of Web Developent,Unknown,General,"fundamentals of web developent, general",Yes,A-013
+B0016,Data Structures and Algorithm Analysis in C++,Mark Allen Weiss,Pearson,"data structures and algorithm analysis in c++, pearson",Yes,A-014
+B0017,IOT Fundamentals,"David Hanes,Gorizalo Salguerio,Rob Barton",Pearson,"iot fundamentals, pearson",Yes,A-015
+B0018,Data Structures and Algorithms,Unknown,General,"data structures and algorithms, general",Yes,A-016
+B0019,MBA CET,Unknown,General,"mba cet, general",Yes,A-017
+B0020,People-Powered Startups,Unknown,General,"people-powered startups, general",Yes,A-018
+B0021,Fundamentals of Data  Science,Unknown,General,"fundamentals of data  science, general",Yes,A-019
+B0022,Operating System Concepts,Abraham Silebers Chatz peter,Wiley,"operating system concepts, wiley",Yes,A-020
+B0023,Data Structures and Algirithm Thinking with Python,Nara Simha Karumanchi,Career Monk,"data structures and algirithm thinking with python, career monk",Yes,A-021
+B0024,Data Structures and Algorithms made easy in JAVA,Nara Simha Karumanchi,Career Monk,"data structures and algorithms made easy in java, career monk",Yes,A-022
+B0025,Java Programming,Unknown,General,"java programming, general",Yes,A-023
+B0026,Artificial Neural Networks,B.Yegnanakayana,PHI Learning Private Limited,"artificial neural networks, phi learning private limited",Yes,A-024
+B0027,Linear Algebra,Unknown,General,"linear algebra, general",Yes,A-025
+B0028,Neural Networks,--,Satish Kumar,"neural networks, satish kumar",Yes,A-026
+B0029,Moving To THE CLOUD,Else Vier,"Dinkar Sitaram,Geetha Manjunath","moving to the cloud, dinkar sitaram,geetha manjunath",Yes,A-027
+B0030,Quantitative Aptitude,Unknown,MCGrawHill,"quantitative aptitude, mcgrawhill",Yes,A-028
+B0031,Gate-2026,--,G.K.Publication,"gate-2026, g.k.publication",Yes,A-029
+B0032,Official GRE Quantitative Reasoning Practice Questions,--,MCGrawHill,"official gre quantitative reasoning practice questions, mcgrawhill",Yes,A-030
+B0033,Data Science and Big Data Analytics,Dr.Mahesh R. Sanghavi,Gigatech Publishing House,"data science and big data analytics, gigatech publishing house",Yes,A-031
+B0034,GATE 2025 Data Science and Artificial Intelligence,--,G.K.Publication,"gate 2025 data science and artificial intelligence, g.k.publication",Yes,A-032
+B0035,MIND MAP MASTERY,Tony Buzan,JAICO PUBLISHING HOUSE,"mind map mastery, jaico publishing house",Yes,A-033
+B0036,USE YOUR HEAD,Tony Buzan,Pearson,"use your head, pearson",Yes,A-034
+B0037,GATE-2026,GKP Editirial Team,G.K.Publication,"gate-2026, g.k.publication",Yes,A-035
+B0038,सायबर संस्कृती,Ramesh Narayan Warkhade,"Institute of knowledge Engineering,Nashik","सायबर संस्कृती, institute of knowledge engineering,nashik",Yes,A-036
+B0039,Introduction to Embedded Syaystems,Shibu K V,MCGrawHill,"introduction to embedded syaystems, mcgrawhill",Yes,A-037
+B0040,Advanced Microprocessors and Peripherals,K M Bhurchandi,MCGrawHill,"advanced microprocessors and peripherals, mcgrawhill",Yes,A-038
+B0043,Advanced Microprocessors and Peripherals,K M Bhurchandi,MCGrawHill,"advanced microprocessors and peripherals, mcgrawhill",Yes,A-039
+B0046,JAVA,Paul Deitel,PHI Learning,"java, phi learning",Yes,A-040
+B0048,Design your Thinking,Pavan Soni,"Penguin Random House,India","design your thinking, penguin random house,india",Yes,A-041
+B0049,THE COMING WAVE,Mustafa Suleyman,"Penguin Random House,UK","the coming wave, penguin random house,uk",Yes,A-042
+B0050,THE FORTUNE AT THE BOTTOM OF THE PYRAMID,C.K.PRAHALD,PEARSON,"the fortune at the bottom of the pyramid, pearson",Yes,A-043
+B0051,PROGRAMMING ARDUINO NEXT STEPS,Simon Monk,MCGrawHill,"programming arduino next steps, mcgrawhill",Yes,A-044
+B0052,THE FORTUNE AT THE BOTTOM OF THE PYRAMID,C.K.PRAHALD,PEARSON,"the fortune at the bottom of the pyramid, pearson",Yes,A-045
+B0056,CYBER SECURITY,Nina Godbole,WILEY,"cyber security, wiley",Yes,A-046
+B0059,उपयोजित मराठी,केतकी मोडक,पद्मगंधा प्रकाशन,"उपयोजित मराठी, पद्मगंधा प्रकाशन",Yes,A-047
+B0062,5 Minds for the Future,Howard Gardner,General,"5 minds for the future, general",Yes,A-048
+B0063,Advanced Microprocessors and Peripherals,A K Ray,Tata MCGrawHill,"advanced microprocessors and peripherals, tata mcgrawhill",Yes,A-049
+B0065,Cryptography and Network Security,William Stallings,Pearson,"cryptography and network security, pearson",Yes,A-050
+B0066,Introduction to EMBEDDED SYSTEMS,SHIBU K V,MCGrawHill,"introduction to embedded systems, mcgrawhill",Yes,A-051
+B0067,"EMBEDDED SYSTEMS(CONCEPTS,DESIGN AND PROGRAMMING)","Parag H.Dave,Himanshu B.Dave",Pearson,"embedded systems(concepts,design and programming), pearson",Yes,A-052
+B0068,Advanced Microprocessors and Peripherals,A K Ray,Tata MCGrawHill,"advanced microprocessors and peripherals, tata mcgrawhill",Yes,A-053
+B0071,5 Minds for the Future,Howard Gardner,General,"5 minds for the future, general",Yes,A-054
+B0072,Cryptography and Network Security,Behrouz A Forouzan,MCGrawHill,"cryptography and network security, mcgrawhill",Yes,A-055
+B0073,EMBEDDED SYSTEMS,Raj Kamal,MCGrawHill,"embedded systems, mcgrawhill",Yes,A-056
+B0074,व्यवहारिक मराठी,ल. रा. नसिराबादकर,"भाषा विकास संशोधन संस्था, कोल्हापूर","व्यवहारिक मराठी, भाषा विकास संशोधन संस्था, कोल्हापूर",Yes,A-057
+B0075,EMBEDDED SYSTEMS,"Parag H.Dave,Himanshu B.Dave",Pearson,"embedded systems, pearson",Yes,A-058
+B0076,CLOUD COMPUTING,RISHABH SHARMA,WILEY,"cloud computing, wiley",Yes,A-059

@@ -1,0 +1,14 @@
+{
+  "issued_books": [
+    {
+      "id": "IB001",
+      "student_id": "S001",
+      "book_id": "B001",
+      "issue_date": "2025-01-15",
+      "return_date": "2025-02-04",
+      "actual_return_date": null,
+      "status": "issued",
+      "late_fee": 0
+    }
+  ]
+}

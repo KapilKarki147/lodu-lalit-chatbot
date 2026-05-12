@@ -1,0 +1,676 @@
+{
+  "logs": [
+    {
+      "id": "L001",
+      "timestamp": "2025-01-20T10:30:00",
+      "user_id": "S001",
+      "action": "searched_books",
+      "details": "Searched for Python books"
+    },
+    {
+      "id": "L0002",
+      "timestamp": "2026-05-06T10:49:54.986581",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Suggest machine learning books"
+    },
+    {
+      "id": "L0003",
+      "timestamp": "2026-05-06T10:50:04.568861",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Find Books"
+    },
+    {
+      "id": "L0004",
+      "timestamp": "2026-05-06T10:50:24.407308",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show me Python books"
+    },
+    {
+      "id": "L0005",
+      "timestamp": "2026-05-06T10:51:18.183342",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What are the library hours?"
+    },
+    {
+      "id": "L0006",
+      "timestamp": "2026-05-06T10:51:41.823194",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "💡 Get Recommendations"
+    },
+    {
+      "id": "L0007",
+      "timestamp": "2026-05-06T10:53:18.689914",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "TIMING OF LIBRARY"
+    },
+    {
+      "id": "L0008",
+      "timestamp": "2026-05-06T10:53:25.211416",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show me Python books"
+    },
+    {
+      "id": "L0009",
+      "timestamp": "2026-05-06T11:29:35.659315",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show most popular books"
+    },
+    {
+      "id": "L0010",
+      "timestamp": "2026-05-06T11:29:35.689639",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "WHAT IS THE TIMING"
+    },
+    {
+      "id": "L0011",
+      "timestamp": "2026-05-06T11:29:35.693655",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show me Python books"
+    },
+    {
+      "id": "L0012",
+      "timestamp": "2026-05-06T11:29:35.715448",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "💡 Get Recommendations"
+    },
+    {
+      "id": "L0013",
+      "timestamp": "2026-05-06T11:29:35.726987",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What are library hours?"
+    },
+    {
+      "id": "L0014",
+      "timestamp": "2026-05-06T11:29:35.739019",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "💡 Get Recommendations"
+    },
+    {
+      "id": "L0015",
+      "timestamp": "2026-05-06T11:29:52.405046",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Return Period"
+    },
+    {
+      "id": "L0016",
+      "timestamp": "2026-05-06T11:29:56.539164",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Late Fees"
+    },
+    {
+      "id": "L0017",
+      "timestamp": "2026-05-06T11:30:01.455083",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Other FAQs"
+    },
+    {
+      "id": "L0018",
+      "timestamp": "2026-05-06T11:31:04.796260",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "WHAT IS THE TIMING OF LIBRARY"
+    },
+    {
+      "id": "L0019",
+      "timestamp": "2026-05-06T11:31:15.346021",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT BOOKS RELATED TO PYTHON"
+    },
+    {
+      "id": "L0020",
+      "timestamp": "2026-05-06T11:33:29.198438",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show me Python books"
+    },
+    {
+      "id": "L0021",
+      "timestamp": "2026-05-06T11:33:42.606976",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Book"
+    },
+    {
+      "id": "L0022",
+      "timestamp": "2026-05-06T11:33:42.632968",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Book"
+    },
+    {
+      "id": "L0023",
+      "timestamp": "2026-05-06T11:33:42.640974",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Book"
+    },
+    {
+      "id": "L0024",
+      "timestamp": "2026-05-06T11:33:59.615382",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show my book bookings"
+    },
+    {
+      "id": "L0025",
+      "timestamp": "2026-05-06T11:34:00.790592",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show my book bookings"
+    },
+    {
+      "id": "L0026",
+      "timestamp": "2026-05-06T11:34:00.817589",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show my book bookings"
+    },
+    {
+      "id": "L0027",
+      "timestamp": "2026-05-06T11:34:07.605556",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What are the library hours?"
+    },
+    {
+      "id": "L0028",
+      "timestamp": "2026-05-06T11:34:26.771916",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0029",
+      "timestamp": "2026-05-06T11:35:45.119899",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What are the library hours?"
+    },
+    {
+      "id": "L0030",
+      "timestamp": "2026-05-06T11:35:49.725138",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "PYTHON"
+    },
+    {
+      "id": "L0031",
+      "timestamp": "2026-05-06T11:37:02.454271",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "📖 My Bookings"
+    },
+    {
+      "id": "L0032",
+      "timestamp": "2026-05-06T11:37:08.284808",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Recommend AI and machine learning books"
+    },
+    {
+      "id": "L0033",
+      "timestamp": "2026-05-06T11:37:16.543547",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Recommend AI and machine learning books"
+    },
+    {
+      "id": "L0034",
+      "timestamp": "2026-05-06T11:37:19.809733",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show me Python books"
+    },
+    {
+      "id": "L0035",
+      "timestamp": "2026-05-06T11:37:28.194706",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0036",
+      "timestamp": "2026-05-06T11:39:41.200337",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0037",
+      "timestamp": "2026-05-06T11:41:05.610757",
+      "user_id": "test",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0038",
+      "timestamp": "2026-05-06T11:41:55.359959",
+      "user_id": "test",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0039",
+      "timestamp": "2026-05-06T11:42:29.790667",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT GATE BOOKS"
+    },
+    {
+      "id": "L0040",
+      "timestamp": "2026-05-06T11:43:07.165997",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "WHO IS THE CORDINATOR"
+    },
+    {
+      "id": "L0041",
+      "timestamp": "2026-05-06T11:43:21.151424",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "RETURN PERIOD OF BOOKS"
+    },
+    {
+      "id": "L0042",
+      "timestamp": "2026-05-06T11:43:36.288713",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "AI BOOKS"
+    },
+    {
+      "id": "L0043",
+      "timestamp": "2026-05-06T11:43:47.431791",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "AI ML BOOKS"
+    },
+    {
+      "id": "L0044",
+      "timestamp": "2026-05-06T11:43:57.993572",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "JOHN PAUL BOOK"
+    },
+    {
+      "id": "L0045",
+      "timestamp": "2026-05-06T11:44:07.260109",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Machine Learning"
+    },
+    {
+      "id": "L0046",
+      "timestamp": "2026-05-06T11:44:13.202666",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show most popular books"
+    },
+    {
+      "id": "L0047",
+      "timestamp": "2026-05-06T11:44:22.515976",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Machine Learning"
+    },
+    {
+      "id": "L0048",
+      "timestamp": "2026-05-06T11:44:34.475345",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "WHAT IS THE LATE FEES"
+    },
+    {
+      "id": "L0049",
+      "timestamp": "2026-05-06T11:44:54.323570",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I AM UNHAPPY WITH YOUR SERVICE WHAT IS THE TIMING OF LIBRARY"
+    },
+    {
+      "id": "L0050",
+      "timestamp": "2026-05-06T11:45:04.621696",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "HELLO"
+    },
+    {
+      "id": "L0051",
+      "timestamp": "2026-05-06T11:45:09.035282",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "BYEE"
+    },
+    {
+      "id": "L0052",
+      "timestamp": "2026-05-06T11:45:15.875120",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Suggest data science books"
+    },
+    {
+      "id": "L0053",
+      "timestamp": "2026-05-06T11:45:20.224602",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What are the library hours?"
+    },
+    {
+      "id": "L0054",
+      "timestamp": "2026-05-06T11:45:23.374060",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show my book bookings"
+    },
+    {
+      "id": "L0055",
+      "timestamp": "2026-05-06T11:45:27.621962",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show most popular books"
+    },
+    {
+      "id": "L0056",
+      "timestamp": "2026-05-06T11:45:32.240428",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Reserve Python Programming"
+    },
+    {
+      "id": "L0057",
+      "timestamp": "2026-05-06T11:46:07.833606",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I WANT COMPUTER NETWORK BOOKS"
+    },
+    {
+      "id": "L0058",
+      "timestamp": "2026-05-06T12:10:07.084391",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what is the timming "
+    },
+    {
+      "id": "L0059",
+      "timestamp": "2026-05-06T12:10:54.403394",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what is the timming of library"
+    },
+    {
+      "id": "L0060",
+      "timestamp": "2026-05-06T12:12:54.107243",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what si the timming of library"
+    },
+    {
+      "id": "L0061",
+      "timestamp": "2026-05-06T12:13:43.977419",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Suggest data science books"
+    },
+    {
+      "id": "L0062",
+      "timestamp": "2026-05-06T12:14:36.920937",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "timing of library"
+    },
+    {
+      "id": "L0063",
+      "timestamp": "2026-05-06T12:14:48.811769",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what is the library timing"
+    },
+    {
+      "id": "L0064",
+      "timestamp": "2026-05-06T12:14:58.682873",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what tis the late fees"
+    },
+    {
+      "id": "L0065",
+      "timestamp": "2026-05-06T12:15:05.112135",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Show my book bookings"
+    },
+    {
+      "id": "L0066",
+      "timestamp": "2026-05-06T12:15:19.098068",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "books related to the computer network"
+    },
+    {
+      "id": "L0067",
+      "timestamp": "2026-05-06T12:15:27.570702",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "books related to gate"
+    },
+    {
+      "id": "L0068",
+      "timestamp": "2026-05-06T12:15:40.441519",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "books on python programming"
+    },
+    {
+      "id": "L0069",
+      "timestamp": "2026-05-06T12:16:00.792510",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "hello"
+    },
+    {
+      "id": "L0070",
+      "timestamp": "2026-05-06T12:16:12.656631",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what is the timing of library"
+    },
+    {
+      "id": "L0071",
+      "timestamp": "2026-05-06T12:16:20.166321",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "who is the coordinator"
+    },
+    {
+      "id": "L0072",
+      "timestamp": "2026-05-06T12:16:41.265554",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "hello"
+    },
+    {
+      "id": "L0073",
+      "timestamp": "2026-05-06T12:16:45.050253",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "who are you"
+    },
+    {
+      "id": "L0074",
+      "timestamp": "2026-05-06T12:16:52.597962",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what can you do?"
+    },
+    {
+      "id": "L0075",
+      "timestamp": "2026-05-06T12:17:03.724009",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "what"
+    },
+    {
+      "id": "L0076",
+      "timestamp": "2026-05-06T12:17:05.326128",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "is"
+    },
+    {
+      "id": "L0077",
+      "timestamp": "2026-05-06T12:17:14.644855",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "show mw some books"
+    },
+    {
+      "id": "L0078",
+      "timestamp": "2026-05-06T12:17:44.777058",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "I'm a beginner in progamming which one would you recommend"
+    },
+    {
+      "id": "L0079",
+      "timestamp": "2026-05-06T12:17:49.391514",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "Get Recommendations"
+    },
+    {
+      "id": "L0080",
+      "timestamp": "2026-05-06T12:17:52.313794",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "View Details"
+    },
+    {
+      "id": "L0081",
+      "timestamp": "2026-05-06T12:17:54.629568",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "More Options"
+    },
+    {
+      "id": "L0082",
+      "timestamp": "2026-05-06T12:18:12.177008",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "give me some thriller gerne books"
+    },
+    {
+      "id": "L0083",
+      "timestamp": "2026-05-06T12:18:25.290689",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "❓ Ask FAQ"
+    },
+    {
+      "id": "L0084",
+      "timestamp": "2026-05-06T12:18:30.594381",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "jello"
+    },
+    {
+      "id": "L0085",
+      "timestamp": "2026-05-06T12:18:34.011388",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "mello"
+    },
+    {
+      "id": "L0086",
+      "timestamp": "2026-05-06T12:18:35.433614",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "hello\\"
+    },
+    {
+      "id": "L0087",
+      "timestamp": "2026-05-06T12:18:41.779077",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "You are dumb"
+    },
+    {
+      "id": "L0088",
+      "timestamp": "2026-05-06T12:18:47.406658",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "HEllo"
+    },
+    {
+      "id": "L0089",
+      "timestamp": "2026-05-06T12:18:58.816902",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "What is the timing of library?"
+    },
+    {
+      "id": "L0090",
+      "timestamp": "2026-05-06T12:19:11.118939",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "ok late fees?"
+    },
+    {
+      "id": "L0091",
+      "timestamp": "2026-05-06T12:19:18.370985",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "and return period?"
+    },
+    {
+      "id": "L0092",
+      "timestamp": "2026-05-06T12:19:27.219247",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "ok suggest me some books"
+    },
+    {
+      "id": "L0093",
+      "timestamp": "2026-05-06T12:19:32.400611",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "any python books"
+    },
+    {
+      "id": "L0094",
+      "timestamp": "2026-05-06T12:19:43.764880",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "books for computer network"
+    },
+    {
+      "id": "L0095",
+      "timestamp": "2026-05-06T12:19:57.413696",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "bye bye"
+    },
+    {
+      "id": "L0096",
+      "timestamp": "2026-05-06T12:38:59.627187",
+      "user_id": "user_guest",
+      "action": "chatbot_query",
+      "details": "i want books of embedded system"
+    }
+  ]
+}

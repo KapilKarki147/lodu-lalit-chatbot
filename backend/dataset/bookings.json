@@ -1,0 +1,13 @@
+{
+  "bookings": [
+    {
+      "id": "BK001",
+      "student_id": "S001",
+      "book_id": "B001",
+      "booking_date": "2025-01-20",
+      "booking_valid_until": "2025-01-22",
+      "status": "pending_pickup",
+      "notes": ""
+    }
+  ]
+}

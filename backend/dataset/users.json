@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "id": "S001",
+      "name": "Rahul Kumar",
+      "email": "rahul.kumar@aids.edu",
+      "password": "password123",
+      "role": "student",
+      "department": "AIDS",
+      "registration_date": "2025-01-15"
+    },
+    {
+      "id": "S002",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@aids.edu",
+      "password": "password123",
+      "role": "student",
+      "department": "AIDS",
+      "registration_date": "2025-01-16"
+    }
+  ],
+  "admin": [
+    {
+      "id": "A001",
+      "name": "Dr. Vishal Puranik",
+      "email": "vishal.puranik@aids.edu",
+      "password": "admin123",
+      "role": "admin",
+      "position": "Library Coordinator"
+    }
+  ]
+}
