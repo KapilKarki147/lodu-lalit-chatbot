@@ -5,11 +5,13 @@ Provides RESTful API endpoints for the chatbot system
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from typing import List, Dict, Any, Optional
 import pandas as pd
 from pathlib import Path
 import json
+import os
 
 from .chatbot_engine import ChatbotEngine
 from .data_manager import DataManager
@@ -489,6 +491,20 @@ async def root():
             "dashboard": "/api/dashboard/stats"
         }
     }
+
+# ==================== Health Check ====================
+
+@app.get("/health")
+async def health_check():
+    """Health check endpoint for deployment monitoring"""
+    return {"status": "healthy", "service": "AIDS Library Chatbot API"}
+
+# ==================== Static Files Serving ====================
+
+# Mount static files for React frontend (for production deployment)
+static_dir = Path(__file__).parent.parent.parent / "static"
+if static_dir.exists():
+    app.mount("/", StaticFiles(directory=str(static_dir), html=True), name="static")
 
 if __name__ == "__main__":
     import uvicorn
